@@ -1,0 +1,44 @@
+{
+  "name": "Md Abdur Rahman",
+  "title": "Software Engineer",
+  "email": "your-email@example.com",
+  "phone": "+880-1XXXXXXXXX",
+  "website": "https://your-portfolio.example.com",
+  "location": "Bangladesh",
+  "linkedin": "https://www.linkedin.com/in/md-abdur-rahman",
+  "github": "https://github.com/md-abdur-rahman",
+  "photo": "rahman.jpg",
+  "skills": [
+    "Python (PyQt5, OpenCV, Pillow)",
+    "Computer Vision & Image Processing",
+    "Desktop UI/UX Design",
+    "Background Removal (rembg)",
+    "REST API integration",
+    "Git, CI/CD, Packaging"
+  ],
+  "experience": [
+    {
+      "title": "Auto Passport Photo Maker",
+      "period": "2025",
+      "summary": "PyQt5 দিয়ে ডেস্কটপ অ্যাপ; ফেস ডিটেকশন, ROI ক্রপ, ব্যাকগ্রাউন্ড রিমুভ, ফুল-স্ক্রিন, ড্রাগ-এন্ড-ড্রপ।",
+      "highlights": [
+        "OpenCV Haar Cascade দিয়ে অটো ক্রপ",
+        "ম্যানুয়াল ROI সিলেকশন",
+        "rembg দিয়ে ব্যাকগ্রাউন্ড রিমুভ",
+        "সাদা ব্যাকগ্রাউন্ড কম্পোজিট, ফাইনাল JPG সেভ",
+        "মেনুবার, টুলটিপ, শর্টকাট, স্ট্যাটাস বার",
+        "ফুল-স্ক্রিন মোড ও আধুনিক UI"
+      ]
+    },
+    {
+      "title": "Computer Vision Utilities",
+      "period": "2023–2024",
+      "summary": "ইমেজ রিসাইজিং, ফিল্টারিং, ব্যাচ প্রসেসিং ও ডেটা ভিজ্যুয়ালাইজেশন টুলস।",
+      "highlights": [
+        "Pillow/OpenCV ইন্টিগ্রেশন",
+        "CLI/GUI মিশ্র টুলিং",
+        "বিভিন্ন ইমেজ ফরম্যাট সাপোর্ট"
+      ]
+    }
+  ]
+}
