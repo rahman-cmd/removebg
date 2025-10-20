@@ -64,13 +64,13 @@ class PassportPhotoApp(QWidget):
         header_layout.addWidget(toggle)
         main.addWidget(header)
 
-        # Hidden menubar to keep shortcuts/actions functional
+        # Menubar with cross-platform compatibility
         menubar = QMenuBar(self)
+        menubar.setNativeMenuBar(False)  # Ensures menubar is visible on Windows
         file_menu = menubar.addMenu("File")
         edit_menu = menubar.addMenu("Edit")
         view_menu = menubar.addMenu("View")
         help_menu = menubar.addMenu("Help")
-        menubar.setVisible(False)
         main.addWidget(menubar)
 
         # Body: three panels
